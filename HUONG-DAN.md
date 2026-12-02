@@ -49,4 +49,4 @@ Groups API và quyền publish_to_groups đã bị Meta gỡ ngày 22/04/2024: h
 
 ## Kiểm tra mã nguồn
 
-Chạy `npm test` hoặc `node --test tests/*.test.mjs`. Kiểm thử dùng dữ liệu tạm, không đăng nhập hoặc gửi nội dung Facebook thật. Các kiểm thử bao gồm xác thực local, chuẩn hóa liên kết, chặn nguồn ngoài, điền biến, chống trùng, trạng thái người dùng xác nhận và lưu dữ liệu qua khởi động lại. Giao diện Facebook và API tìm kiếm cần kiểm tra riêng bằng tài khoản/khóa thực tế của bạn.
+Chạy `npm test` hoặc `node --test tests/app.test.mjs` trong thư mục công cụ. Kiểm thử dùng dữ liệu tạm, không đăng nhập hoặc gửi nội dung Facebook thật. Các kiểm thử bao gồm xác thực local, chuẩn hóa liên kết, chặn nguồn ngoài, điền biến, chống trùng, trạng thái người dùng xác nhận và lưu dữ liệu qua khởi động lại. Giao diện Facebook và API tìm kiếm cần kiểm tra riêng bằng tài khoản/khóa thực tế của bạn.

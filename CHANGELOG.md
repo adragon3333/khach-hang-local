@@ -4,7 +4,7 @@
 
 - Chuẩn bị kho Git với README, hướng dẫn phát triển, bàn giao và lộ trình ưu tiên.
 - Bổ sung workflow kiểm thử Windows/Ubuntu, Node.js 20/22.
-- Sửa npm test để chạy trên Windows Node.js 20, không phụ thuộc shell mở rộng wildcard.
+- Sửa npm test bằng đường dẫn file test cụ thể để chạy trên Windows Node.js 20 và Node.js 22, không phụ thuộc mở rộng wildcard hoặc cách Node xử lý đường dẫn thư mục.
 - Mở rộng .gitignore cho dữ liệu runtime, hồ sơ trình duyệt, khóa, môi trường, log và gói bàn giao.
 - Chuẩn hóa line ending theo loại file.
 
