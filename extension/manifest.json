@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Khách Hàng Local • Lưu nhu cầu","version":"0.1.0","description":"Xem trước và lưu nhóm hoặc bài đang hiển thị từ tab Facebook bạn chọn vào công cụ local.","permissions":["activeTab","scripting","storage"],"host_permissions":["http://127.0.0.1/*"],"action":{"default_popup":"popup.html","default_title":"Lưu vào Khách Hàng Local"}}
