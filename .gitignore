@@ -1,0 +1,16 @@
+data/
+**/profiles/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pid
+*.lock
+*.tmp
+*.zip
+*.bundle
+coverage/
+work/
+*.log
